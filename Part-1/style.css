@@ -1,0 +1,86 @@
+/* Style for the whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* A container for our content */
+.container {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+}
+
+/* Style the main heading */
+h1 {
+  color: #333;
+}
+
+/* Style the image */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* Style the link */
+a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #007bff;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Style the button */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #28a745;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* Media Query for smaller devices (e.g., mobile phones) */
+@media (max-width: 600px) {
+  body {
+    /* Remove vertical alignment to have content start from the top */
+    align-items: flex-start;
+  }
+
+  .container {
+    /* Reduce padding to give content more space */
+    padding: 20px;
+
+    /* Remove shadow and rounded corners to make it feel full-width */
+    box-shadow: none;
+    border-radius: 0;
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  h1 {
+    /* Make the heading slightly smaller on small screens */
+    font-size: 1.8em;
+  }
+}
