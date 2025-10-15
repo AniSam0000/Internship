@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced To-Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>My Tasks</h1>
+        <p id="current-date"></p>
+      </div>
+
+      <form id="add-task-form">
+        <input type="text" id="task-input" placeholder="enter to-do items" />
+        <button type="submit">Submit</button>
+      </form>
+
+      <div>
+        <ul id="task-list"></ul>
+      </div>
+
+      <p id="empty-state" class="hidden">
+        You have no tasks yet. Add one above!
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
